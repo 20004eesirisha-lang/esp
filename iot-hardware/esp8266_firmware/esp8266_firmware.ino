@@ -43,7 +43,7 @@ const bool RGB_COMMON_ANODE   = false;
 // Replace these with your Wi-Fi credentials. Use a 2.4 GHz network.
 const char* WIFI_SSID     = "Nothing Phone (3a)_2505";
 const char* WIFI_PASSWORD = "praveen DSP";
-const char* TELEMETRY_URL = "https://esp8266-x3ba.onrender.com/api/telemetry";
+const char* TELEMETRY_URL = "https://esp-i9mb.onrender.com/api/telemetry";
 const char* NODE_ID       = "NODE_ESP8266_01";
 
 // ---------------- ACS712 calibration ----------------
